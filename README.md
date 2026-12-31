@@ -66,6 +66,11 @@ The model predicted an estimated flight fare of ₹4,387.10 for a sample flight.
 - `Flight_Fare.xlsx` – Dataset.
 - `flight_price_model.pkl` – Saved machine learning model.
 - `flight_price_preprocessor.pkl` – Saved preprocessing pipeline.
+- ## Download Trained Model
+
+The trained Random Forest model is available in GitHub Releases.
+
+[Download Flight Price Prediction Model (.pkl)](https://github.com/Mithra12333/flight-fare-prediction/releases/tag/v1.0)
 
 ## Conclusion
 The Random Forest Regressor achieved the best performance among the evaluated models, with an R² score of approximately 90.24%. The project demonstrates how machine learning can be used to estimate flight ticket prices based on flight details.
